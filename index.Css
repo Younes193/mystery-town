@@ -59,6 +59,10 @@ body {
 
     opacity: 0;
 }
+.word0 {
+    animation: showWord 1.5s ease 0s forwards;
+    
+}
 .word1 {
     animation: showWord 1.5s ease 1.5s forwards;
     
@@ -105,14 +109,41 @@ body {
 
 
 .mt-link {
-    text-decoration: none;
+    position: center;
     color: #ff6600;
     cursor: pointer;
-    position: centre;
+    background: #000000;
+    left: 50%;
+    top: 50%;
+    
 }
 
 .mt-link:hover {
+    position: center;
+    text-align: center;
+    text-decoration: none;
     color: white;
     transition: 0.3s;
+    left: 50%;
+    top: 50%;
 
+}
+
+h1 {
+    
+    color: #ff6600;
+    font-size: 20px;
+    position: center;
+    text-align: center;
+    left: 50%;
+    top: 88%;
+}
+p{
+    
+    color: #ff6600;
+    font-size: 12px;
+    position: center;
+    text-align: center;
+    left: 50%;
+    top: 57%;
 }
