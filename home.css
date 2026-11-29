@@ -1,0 +1,156 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body{
+    background-image: url("mt.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    width: 100%;
+    height: 100vh;
+}
+
+
+
+.home {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background: #050505;
+    color: white;
+}
+
+
+.about-card {
+    color: white;
+    padding: 10px 20px;
+    position: relative;
+}
+
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 5px;
+}
+
+.navbar nav {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.navbar nav a {
+    color: #999;
+    text-decoration: none;
+    font-size: 12px;
+    transition: 0.3s;
+}
+
+.navbar nav a:hover {
+    color: white;
+}
+
+.navbar nav .active {
+    background: #292929;
+    color: white;
+    padding: 9px 16px;
+    border-radius: 30px;
+}
+
+
+/* TEXTE PRESENTATION */
+
+.about-content {
+    position: absolute;
+
+    top: 50%;
+    left: 25px;
+    right: 35px;
+
+    transform: translateY(-50%);
+}
+
+.about-content h1 {
+    font-size: clamp(28px, 3vw, 40px);
+    font-weight: 700;
+
+    margin-bottom: 20px;
+}
+
+.about-content p {
+    color: #999;
+
+    font-size: 13px;
+    line-height: 1.6;
+
+    margin-bottom: 18px;
+}
+
+
+/* SIGNATURE DROITE */
+
+.signature{
+    margin-top: 30px;
+    text-align: right;
+
+    font-family: cursive;
+    font-size: 23px;
+    font-style: italic;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 800px) {
+
+    body {
+        padding: 15px;
+    }
+
+    .portfolio {
+        grid-template-columns: 1fr;
+        max-width: 500px;
+    }
+
+    .profile-card {
+        min-height: 550px;
+    }
+
+    .about-card {
+        min-height: 500px;
+    }
+
+    .about-content {
+        left: 15px;
+        right: 15px;
+    }
+
+    .navbar nav {
+        gap: 9px;
+    }
+
+    .navbar nav a {
+        font-size: 10px;
+    }
+}
+
+@media (max-width: 400px) {
+
+    .navbar {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .about-content h1 {
+        font-size: 27px;
+    }
+
+}
