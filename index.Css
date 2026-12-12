@@ -79,6 +79,12 @@ body {
 .word4 {
     animation: showWord 1.5s ease 6s forwards;
 }
+.white {
+    color: #fff;
+}
+.orange {
+    color: #FF6600;
+}
 
 @keyframes showWord {
     0% {
@@ -146,28 +152,27 @@ p{
     text-align: center;
     left: 50%;
     top: 57%;
+    margin-top: 50px;
 }
 .container {
     display: grid;
     grid-template-columns: repeat(1, 350px);
-    gap: 30px;
+    gap: 20px;
     justify-content: center;
     margin-top: 100px;
-      animation: disappear 9s ease 100s forwards;
+
     
 }
 
 .box {
-    height: 150px;
+    height: 300px;
     border-radius: 30px;
     display: flex;
     justify-content: center ;
     align-items: center;
     font-size: 20px;
-    font-weight: bold;
-}
-.box {
-  transition: transform 0.3s ease;
+    font-weight: center;
+    transition: transform 0.3s ease;
 }
 
 .box:hover {
@@ -176,4 +181,9 @@ p{
 .box:hover {
   box-shadow: 0 0 20px #ff4400;
   transition: 0.3s;
+}
+.box1 a {
+    color: rgb(255, 123, 0);
+    text-decoration: none;
+    font-size: 100px;
 }
