@@ -157,7 +157,6 @@ body {
 
 
 
-/* DESCRIPTION */
 
 .profile-description {
     position: absolute;
@@ -175,7 +174,6 @@ body {
 }
 
 
-/* RESEAUX SOCIAUX */
 
 .socials {
     position: absolute;
@@ -254,8 +252,6 @@ body {
 }
 
 
-/* TEXTE PRESENTATION */
-
 .about-content {
     position: absolute;
 
@@ -283,19 +279,8 @@ body {
 }
 
 
-/* SIGNATURE DROITE */
-
-.signature{
-    margin-top: 30px;
-    text-align: right;
-
-    font-family: cursive;
-    font-size: 23px;
-    font-style: italic;
-}
 
 
-/* RESPONSIVE */
 
 @media (max-width: 800px) {
 
