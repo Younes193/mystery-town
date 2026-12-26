@@ -353,8 +353,6 @@ nav a:hover {
     font-size: 11px;
 }
 
-/* MOBILE */
-
 @media (max-width: 600px) {
     .project-layout {
         grid-template-columns: 1fr;

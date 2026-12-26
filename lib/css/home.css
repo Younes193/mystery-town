@@ -73,3 +73,16 @@ body {
   box-shadow: 0 0 20px #ff4400;
   transition: 0.3s;
 }
+@media (max-width: 600px) {
+    .container {
+        grid-template-columns: 1fr;
+    }
+
+    .box1 {
+        min-height: 300px;
+    }
+
+    .box2,.box4 {
+        min-height: 200px;
+    }
+}
